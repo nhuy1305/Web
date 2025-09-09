@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Buy Vegetables</title>
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="./css/style.css">
+	<link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+	<header class="header">
+		<a href="#" class="logo"><i class="fa fa-shopping-basket" aria-hidden="true"></i>Vegetables</a>
+
+		<nav class="navbar">
+			<a href="#home">home</a>
+			<a href="#features">features</a>
+			<a href="#products">produts</a>
+			<a href="#categories">categories</a>
+			<a href="#reviews">reviews</a>
+			<a href="#blogs">blogs</a>
+		</nav>
+
+		<div class="icons">
+			<div class="fa fa-bars" id="menu-btn"></div>
+			<div class="fa fa-search" id="search-btn"></div>
+			<div class="fa fa-shopping-cart" id="cart-btn"></div>
+			<div class="fa fa-user" id="login-btn"></div>
+		</div>
+
+		<form class="search-form">
+			<input type="search" id="search-box" placeholder="Search Here ...">
+			<label for="search-box" class="fa fa-search"></label>
+		</form>
+
+		<div class="shopping-cart">
+			<div class="box">
+				<i class="fa fa-trash"></i>
+				<img src="./img/caido.jpg" alt="" width="110px" height="150px">
+				<div class="content">
+					<h3>Mango</h3>
+					<span class="price">$5.99/-</span>
+					<span class="quantity">Qty : 1</span>
+				</div>
+			</div>
+
+			<div class="box">
+				<i class="fa fa-trash"></i>
+				<img src="./img/caihanoi.jpg" alt="" width="110px" height="150px">
+				<div class="content">
+					<h3>Rambutan</h3>
+					<span class="price">$9.99/-</span>
+					<span class="quantity">Qty : 3</span>
+				</div>
+			</div>
+
+			<div class="box">
+				<i class="fa fa-trash"></i>
+				<img src="./img/caihoa.jpg" alt="" width="110px" height="150px">
+				<div class="content">
+					<h3>Grapefruit</h3>
+					<span class="price">$2.49/-</span>
+					<span class="quantity">Qty : 5</span>
+				</div>
+			</div>
+
+			<div class="total">total : $18.24/- </div>
+			<a href="#" class="btn">Checkout</a>
+		</div>
+
+		<form action="#" class="login-form">
+			<h3>Login Now</h3>
+			<input type="email" placeholder="Your email" class="box" required>
+			<input type="password" placeholder="You password" class="box" required>
+			<p>Forget Your Password <a href="#">Click Here</a></p>
+			<p>Don't Have A Account <a href="#">Create Now</a></p>
+			<input type="submit" value="Login Now" class="btn">
+		</form>
+
+
+	</header>
+
+	<section class="home" id="home">
+		<div class="content">
+			<h3>Fresh And <span>Organic</span> Product For You</h3>
+			<p>This Website Is Designed By NhuY And You Also Can Do It
+				Everyone Can Learn An Easy Way That How To Create A Website
+			</p>
+			<a href="#" class="btn">Shop Now</a>
+		</div>
+	</section>
+
+	<section class="features" id="features">
+		<h1 class="heading">Our<span> Features</span></h1>
+
+		<div class="box-container">
+			<div class="box">
+				<img src="./img/caisuplo.jpg" alt="">
+				<h3>fresh and organic</h3>
+				<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+					Officia nihil incidunt magni enim</p>
+				<a href="#" class="btn">Read More</a>
+			</div>
+
+			<div class="box">
+				<img src="./img/caitrang.jpg" alt="">
+				<h3>fresh and organic</h3>
+				<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+					Officia nihil incidunt magni enim</p>
+				<a href="#" class="btn">Read More</a>
+			</div>
+
+			<div class="box">
+				<img src="./img/khongbiet.jpg" alt="">
+				<h3>fresh and organic</h3>
+				<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+					Officia nihil incidunt magni enim</p>
+				<a href="#" class="btn">Read More</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="products" id="products">
+		<h1 class="heading">Our <span>Products</span></h1>
+		<div class="swiper product-slider">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide box">
+					<img src="./img/raumuong.jpg" alt="">
+					<h1>Fresh Rambutan</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star-half"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+
+				<div class="swiper-slide box">
+					<img src="./img/suplo.jpg" alt="">
+					<h1>Fresh Blueberry</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star-half"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+
+				<div class="swiper-slide box">
+					<img src="./img/caihanoi.jpg" alt="">
+					<h1>Fresh Apple</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star-half"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+
+				<div class="swiper-slide box">
+					<img src="./img/caitrang.jpg" alt="">
+					<h1>Fresh Mango</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+			</div>
+		</div>
+
+
+		<div class="swiper product-slider">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide box">
+					<img src="./img/caisuplo.jpg" alt="">
+					<h1>Fresh Grapefruit</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star-half"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+
+				<div class="swiper-slide box">
+					<img src="./img/raumuong.jpg" alt="">
+					<h1>Fresh Banana</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+
+				<div class="swiper-slide box">
+					<img src="./img/caido.jpg" alt="">
+					<h1>Fresh Watormelon</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star-half"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+
+				<div class="swiper-slide box">
+					<img src="./img/suplo.jpg" alt="">
+					<h1>Fresh Mango</h1>
+					<div class="price">$12.99/- -15.99/-</div>
+					<div class="star">
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star"></i>
+						<i class="fa fa-star-half"></i>
+					</div>
+					<a href="#" class="btn">Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+	<script src="./script/script.js"></script>
+
+</body>
+
+</html>
